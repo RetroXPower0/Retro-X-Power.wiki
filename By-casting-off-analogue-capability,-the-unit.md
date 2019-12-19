@@ -1,0 +1,3 @@
+By <a href="https://willbeheal.com/retro-x-power/">Retro X Power</a> casting off analogue capability, the unit has controllers that are not compatible with some other device (it appears as although they have got a custom attachment instead of USB). Imagine if you picked this up for £89.99 and it came with controllers that used USB connectivity and had been PS4 well matched? I do not suppose Sony's Finance dept would be mainly satisfied with that. £89.Ninety nine and no adaptor covered Minor in comparison to my different .
+
+[https://willbeheal.com/retro-x-power/](https://willbeheal.com/retro-x-power/)
